@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Virtual</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .contenedor {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .producto {
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .producto img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .producto h3 {
+            color: #1e3a8a;
+        }
+
+        .precio {
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1e40af;
+        }
+
+        .carrito {
+            background-color: white;
+            margin: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tienda Virtual</h1>
+    <p>Productos tecnológicos</p>
+</header>
+
+<section class="contenedor">
+
+    <div class="producto">
+        <img src="https://via.placeholder.com/200" alt="Producto 1">
+        <h3>Audífonos</h3>
+        <p class="precio">$50.000</p>
+        <button>Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="descargar.webp" alt="Producto 2">
+        <h3>Mouse inalámbrico</h3>
+        <p class="precio">$35.000</p>
+        <button>Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="https://via.placeholder.com/200" alt="Producto 3">
+        <h3>Teclado</h3>
+        <p class="precio">$60.000</p>
+        <button>Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="https://via.placeholder.com/200" alt="Producto 4">
+        <h3>USB 32GB</h3>
+        <p class="precio">$25.000</p>
+        <button>Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="https://via.placeholder.com/200" alt="Producto 5">
+        <h3>Cargador</h3>
+        <p class="precio">$40.000</p>
+        <button>Agregar al carrito</button>
+    </div>
+
+</section>
+
+<section class="carrito">
+    <h2>🛒 Carrito de compras</h2>
+    <p>Los productos agregados aparecerán aquí.</p>
+</section>
+
+<footer>
+    <p>© 2026 - Tienda Virtual Escolar</p>
+</footer>
+
+</body>
+</html>
